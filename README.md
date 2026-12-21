@@ -2,7 +2,7 @@
 
 Set of useful helpers and boilerplate code for WinUI
 
-## Decumentation
+## Documentation
 
 See the [WinUI Helpers Gallery](https://github.com/foxypiratecove37350/WinUIHelpersGallery) app for documentation and samples.
 
@@ -25,4 +25,4 @@ dotnet add package WinUIHelpers
 
 ## License
 
-This project is licensed under the GNU General Public License v2 - see the [LICENSE](./LICENSE) file for details.
+This project is licensed under the GNU General Public License v2 - see the [LICENSE](./LICENSE.txt) file for details.
